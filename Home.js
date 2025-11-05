@@ -1,90 +1,81 @@
-document.addEventListener("DOMContentLoaded", () => {
-
-    const contactBtn = document.getElementById("contactBtn");
-    const popup = document.getElementById("popupBox");
-    const closeBtn = document.getElementById("closeBtn");
-
-    contactBtn.addEventListener("click", () => {
-        popup.classList.add("show");
+  const elements = document.querySelectorAll('.fade-scroll');
+  
+  function showOnScroll() {
+    elements.forEach(el => {
+      const position = el.getBoundingClientRect().top;
+      if (position < window.innerHeight - 100) {
+        el.classList.add('show');
+      }
     });
+  }
 
-    closeBtn.addEventListener("click", () => {
-        popup.classList.remove("show");
-    });
+  window.addEventListener('scroll', showOnScroll);
+  showOnScroll();
 
-});
+  const cards = document.querySelectorAll("[data-animate]");
 
-
-function goToLogin() {
-  window.location.href = "Login.html";
-}
-
-function goToSignup() {
-  window.location.href = "SignUp.html";
-}
-
-function learnMore() {
-  alert("This is Mehmood AirPods Store — premium sound, modern design!");
-}
-
-// When page scrolls, show feature boxes with fade-up animation
-window.addEventListener("scroll", () => {
-  const boxes = document.querySelectorAll(".feature-box");
-  boxes.forEach(box => {
-    const boxTop = box.getBoundingClientRect().top;
-    const trigger = window.innerHeight * 0.85; // 85% of screen height
-    if (boxTop < trigger) {
-      box.classList.add("visible");
+function showCards() {
+  cards.forEach((card) => {
+    const rect = card.getBoundingClientRect().top;
+    if (rect < window.innerHeight - 70) {
+      card.classList.add("show");
     }
+  });
+}
+
+window.addEventListener("scroll", showCards);
+showCards();
+document.querySelector(".learn-more-btn").addEventListener("click", function(e) {
+  e.preventDefault();
+  document.querySelector("#why").scrollIntoView({
+    behavior: "smooth"
   });
 });
 
-// Small glowing animation every few seconds
-setInterval(() => {
-  const boxes = document.querySelectorAll(".feature-box2");
-  const randomBox = boxes[Math.floor(Math.random() * boxes.length)];
-  randomBox.classList.add("glow");
-  setTimeout(() => randomBox.classList.remove("glow"), 1000);
-}, 3000);
+let popup = document.getElementById("popup");
+let openBtn = document.getElementById("openPopupBtn");
+let closeBtn = document.getElementById("closePopupBtn");
+let closeBtn2 = document.getElementById("closePopupBtn2");
 
-
-document.getElementById("learnMoreBtn").addEventListener("click", function () {
-            document.getElementById("feature-box2").scrollIntoView({
-                behavior: "smooth"
-            });
-        });
-
-        document.getElementById("learnMoreBtn").addEventListener("click", function() {
-    document.getElementById("features").scrollIntoView({ behavior: "smooth" });
+openBtn.addEventListener("click", () => {
+  popup.classList.remove("hidden");
 });
 
-document.querySelector('.learn-more-btn').addEventListener('click', function() {
-  document.getElementById('about').scrollIntoView({ behavior: 'smooth' });
+closeBtn.addEventListener("click", () => {
+  popup.classList.add("hidden");
 });
 
-let selectedRating = 0;
+closeBtn2.addEventListener("click", () => {
+  popup.classList.add("hidden");
+});
 
-document.querySelectorAll(".star").forEach(star => {
-  star.addEventListener("click", function () {
-    selectedRating = this.getAttribute("data-value");
-    document.querySelectorAll(".star").forEach(s => s.classList.remove("selected"));
-    this.classList.add("selected");
-    let prev = this.previousElementSibling;
-    while(prev){
-      prev.classList.add("selected");
-      prev = prev.previousElementSibling;
-    }
+let stars = document.querySelectorAll(".star");
+let rating = 0;
+
+stars.forEach(star => {
+  star.addEventListener("click", function() {
+    rating = this.getAttribute("data-value");
+    stars.forEach(s => s.classList.remove("selected"));
+    for(let i = 0; i < rating; i++) stars[i].classList.add("selected");
   });
 });
+{
+const form = document.getElementById("feedbackForm");
+const popup = document.getElementById("thankPopup");
+const closePopup = document.getElementById("closePopup");
 
-document.getElementById("feedbackForm").addEventListener("submit", function(event){
-  event.preventDefault();
-  alert(
-    "Thank You for your Feedback!\n\n" +
-    "Name: " + document.getElementById("name").value +
-    "\nEmail: " + document.getElementById("email").value +
-    "\nRating: " + selectedRating + " Stars"
-  );
+form.addEventListener("submit", function(e) {
+  e.preventDefault();
+  popup.classList.remove("hidden"); // Show popup
+  form.reset();
+  stars.forEach(s => s.classList.remove("selected"));
+  rating = 0;
 });
 
-
+closePopup.addEventListener("click", () => {
+  popup.classList.add("hidden"); // Hide popup
+});
+}
+document.getElementById("signInBtn").addEventListener("click", function () {
+  window.location.href = "SignUp.html";  // yahan apna actual login page ka naam likho
+});

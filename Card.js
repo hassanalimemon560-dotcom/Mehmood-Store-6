@@ -1,33 +1,35 @@
-function loadCart(){
-  let cart = JSON.parse(localStorage.getItem("cart")) || [];
-  let container = document.getElementById("cart-items");
-  let total = 0;
-  container.innerHTML = "";
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
-  cart.forEach((item, index) => {
-    container.innerHTML += `
-      <div style="display:flex;align-items:center;margin-bottom:10px;">
-        <img src="${item.image}" width="60" style="margin-right:10px;">
-        <div style="flex:1;">
-          <b>${item.name}</b><br>
-          Rs. ${item.price}
-        </div>
-        <button onclick="removeItem(${index})" style="background:red;color:white;border:none;padding:5px 10px;">
-          Remove
-        </button>
-      </div>
-    `;
-    total += item.price;
-  });
+  function updateCartUI() {
+    let container = document.getElementById("cartItems");
+    let totalPrice = 0;
+    container.innerHTML = "";
 
-  document.getElementById("total").innerText = total;
-}
+    cart.forEach((item, index) => {
+      totalPrice +=item.price * item.quantity;
+      container.innerHTML += `
+        <div class="item">
+          <img src="${item.img}">
+          <p>${item.name}</p>
+          <p>Rs. ${500}</p>
+          <div class="qty-controls">
+            <button onclick="changeQty(${index}, 'minus')">-</button>
+            <span> ${item.quantity} </span>
+            <button onclick="changeQty(${index}, 'plus')">+</button>
+          </div>
+        </div>`;
+    });
 
-function removeItem(index){
-  let cart = JSON.parse(localStorage.getItem("cart")) || [];
-  cart.splice(index, 1);
-  localStorage.setItem("cart", JSON.stringify(cart));
-  loadCart();
-}
+    document.getElementById("totalPrice").innerText = totalPrice;
+    localStorage.setItem("cart", JSON.stringify(cart));
+  }
 
-loadCart();
+  function changeQty(index, type) {
+    if (type === "plus") cart[index].quantity++;
+    else cart[index].quantity--;
+
+    if (cart[index].quantity <= 0) cart.splice(index, 1);
+    updateCartUI();
+  }
+
+  updateCartUI();

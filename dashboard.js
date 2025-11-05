@@ -1,69 +1,44 @@
-let wish = 0;
-
-document.querySelectorAll(".cartBtn").forEach(btn => {
-    btn.addEventListener("click", () => {
-        cart++;
-        document.getElementById("cartCount").innerText = cart;
-    });
-});
-
-document.querySelectorAll(".wishBtn").forEach(btn => {
-    btn.addEventListener("click", () => {
-        wish++;
-        document.getElementById("wishCount").innerText = wish;
-    });
-});
-let cart = JSON.parse(localStorage.getItem("cartItems")) || [];
-
-document.querySelectorAll(".cartBtn").forEach(btn => {
-    btn.addEventListener("click", (e) => {
-
-        let card = e.target.closest(".product-card");
-        let item = {
-            name: card.dataset.name,
-            price: card.dataset.price,
-            img: card.dataset.img,
-            qty: 1
-        };
-
-        cart.push(item);
-        localStorage.setItem("cartItems", JSON.stringify(cart));
-        updateCartCount();
-    });
-});
-
-function updateCartCount(){
-    document.getElementById("cartCount").innerText = cart.length;
-}
-
-updateCartCount();
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
 
 function addToCart(name, price, img) {
-  let cart = JSON.parse(localStorage.getItem("cart")) || [];
+    let product = cart.find(item => item.name === name);
 
-  cart.push({ name, price, img });
+    if (product) {
+        product.quantity++;
+    } else {
+        cart.push({ name, price, img, quantity: 1 });
+    }
 
-  localStorage.setItem("cart", JSON.stringify(cart));
-
-  // Update cart counter
-  let count = document.getElementById("cartCount");
-  if(count) count.innerText = cart.length;
-
-  alert(name + " added to cart ✅");
-}
-// Cart Count Function
-function updateCartCount() {
-    let cart = JSON.parse(localStorage.getItem("cart")) || [];
-    document.getElementById("cart-count").textContent = cart.length;
-}
-
-// When user adds to cart (example function)
-function addToCart(product) {
-    let cart = JSON.parse(localStorage.getItem("cart")) || [];
-    cart.push(product);
     localStorage.setItem("cart", JSON.stringify(cart));
-    updateCartCount(); // refresh count
+    updateCartCount();
 }
 
-// Run on Page Load
+function updateCartCount() {
+    document.getElementById("cartCount").innerText = `(${cart.length})`;
+}
 updateCartCount();
+
+document.getElementById("menuToggle").addEventListener("click", () => {
+  document.getElementById("menu").classList.toggle("show");
+});
+
+document.getElementById("loginBtn").addEventListener("click", () => {
+  window.location.href = "login.html";
+});
+
+document.getElementById("signupBtn").addEventListener("click", () => {
+  window.location.href = "signup.html";
+});
+
+let cartCount = 0;
+
+const buttons = document.querySelectorAll(".addToCartBtn");
+const cartDisplay = document.getElementById("cartCount");
+
+buttons.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    cartCount++;
+    cartDisplay.innerText = `(${cartCount})`;
+  });
+});
+document.getElementById("year").textContent = new Date().getFullYear();

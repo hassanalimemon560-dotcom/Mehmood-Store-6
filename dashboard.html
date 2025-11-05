@@ -4,417 +4,428 @@
 <meta charset="UTF-8">
 <title>Mehmood AirPods Store</title>
 <link rel="stylesheet" href="./dashboard.css">
+<link rel="icon" type="image/png" href="https://img.freepik.com/premium-vector/abstract-rm-initials-logo-modern-style_697205-1004.jpg?semt=ais_hybrid&w=740&q=80">
 </head>
 <body>
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-<div class="top-bar">
-  <span>You can also order on WhatsApp: +92 370 6651729</span>
-  <div class="top-options">
-    <a href="Login.html">Login</a> |
-    <a href="SignUp.html">Sign Up</a> |
-  </div>
-</div>
-
-<header class="main-header">
-  <div class="logo-section">
-    <img src="logo/images-removebg-preview.png" alt="Logo">
-    <h2>Mehmood Store</h2>
+<header>
+  <div class="top-bar">
+    <p>You can also order on WhatsApp: +92 370 6651729</p>
+    <div class="auth-links">
+      <a id="loginBtn">Login</a> | <a id="signupBtn">Sign Up</a>
+    </div>
   </div>
 
-  <div class="search-box">
-    <input type="text" placeholder="Search AirPods...">
-    <button><i class="fa fa-search"></i></button>
-  </div>
+  <nav class="navbar">
+    <div class="logo">
+      <img src="./logo/images-removebg-preview.png" alt="" />
+      <span>Mehmood Store</span>
+    </div>
 
-  <div class="cart-section" onclick="addToCart()">
-   <a href="Card.html" class="cart-btn">
-   🛒 Cart ( <span id="cart-count">0</span> )</a>
-  </div>
+    <div class="search-box">
+      <input type="text" placeholder="Search AirPods..." />
+      <button>🔍</button>
+    </div>
+
+    <div class="cart">
+      🛒 <a href="Card.html"><span id="cartCount">(0)</span></a>
+    </div>
+
+    <div class="menu-toggle" id="menuToggle">☰</div>
+  </nav>
+
+  <ul class="menu" id="menu">
+    <li>SALE</li>
+    <li>AIRPODS</li>
+    <li>EARBUDS</li>
+    <li>ACCESSORIES</li>
+    <li>BLOG</li>
+    <li>CONTACT</li>
+  </ul>
 </header>
-
-<nav class="nav-bar">
-  <a href="#">SALE</a>
-  <a href="#">AIRPODS</a>
-  <a href="#">EARBUDS</a>
-  <a href="#">ACCESSORIES</a>
-  <a href="#">BLOG</a>
-  <a href="#">CONTACT</a>
-</nav>
 <div class="product-container">
 
   <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
     <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
   </div>
 
   <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
     <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
   </div>
 
   <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
     <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+ <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+   <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
+  </div>
+
+  <div class="product-card">
+    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="">
+    <h3>Airpods Pro 2</h3>
+    <p>Rs. 500</p>
+ <button onclick="addToCart('Airpods Pro 2', 500, 'airpods1.png')" class="addToCartBtn">Add to Cart</button>
   </div>
 </div>
-</div>
+<footer class="footer">
+  <div class="footer-container">
 
-<div class="product-container">
+    <div class="footer-section">
+      <h3 class="logo">Mehmood Store</h3>
+      <p>High quality products at best price.</p>
+      <div class="social">
+        <a href="https://www.facebook.com/"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.instagram.com/hassan_ff_1234/"><i class="fab fa-instagram"></i></a>
+        <a href="https://web.whatsapp.com/"><i class="fab fa-whatsapp"></i></a>
+      </div>
+    </div>
 
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <a href="#">Home</a>
+      <a href="#">Products</a>
+      <a href="#">Cart</a>
+      <a href="#">Contact Us</a>
+    </div>
+
+    <div class="footer-section">
+      <h4>Contact Info</h4>
+      <p>📍 Hyderabad-Sindh , Pakistan</p>
+      <p>📞 +92 370 6651729</p>
+      <p>✉ support@mehmoodstore.com</p>
+    </div>
+
+    <div class="footer-section newsletter">
+      <h4>Subscribe</h4>
+      <input type="email" placeholder="Enter your email">
+      <button>Subscribe</button>
+    </div>
+
   </div>
 
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
+  <div class="footer-bottom">
+    <p>© <span id="year"></span> Mehmood Store | All Rights Reserved</p>
+    <p class="footer-text">© Website Moding And Creating By Hassan Ali</p>
   </div>
+</footer>
 
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
+<!-- FontAwesome Icons -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
 
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
-
-<div class="product-container">
-
-  <div class="product-card">
-    <img src="https://www.buykarlo.pk/wp-content/uploads/2022/12/apple_airpods_pro_2_anc_hengxuan_wireless_bluetooth_earphone_active_noise_cancellation-scaled.jpeg" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQWgQpmA_0YPcCYVvBKUFeuLokTZEUkvt0MoA&s" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-
-  <div class="product-card">
-    <img src="https://airpods.pk/wp-content/uploads/2023/08/airpods-pro-black.webp" alt="Airpods Pro">
-    <h3>Airpods Pro 2</h3>
-    <p class="price">Rs. 500</p>
-    <button onclick="addToCart('Airpods Pro 2', 500, 'airpods.jpg')">Add to Cart</button>
-  </div>
-</div>
-</div>
 <script src="./dashboard.js"></script>
 </body>
 </html>
